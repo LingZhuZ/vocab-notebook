@@ -1,4 +1,4 @@
-param([switch]$Force)
+﻿param([switch]$Force)
 $ErrorActionPreference = "Stop"
 $root = $PSScriptRoot
 $wordsPath = Join-Path $root "words.json"
