@@ -23,10 +23,10 @@ if ($proxy.ProxyEnable -eq 1 -and $proxy.ProxyServer) {
 }
 
 # 2.5) 凭据：只认本机的 .git-credentials（绕过会弹浏览器登录的 Git Credential Manager）
-git config --global credential.helper "" 2>$null
-git config --global --add credential.helper store 2>$null
-git config --local credential.helper "" 2>$null
-git config --local --add credential.helper store 2>$null
+git config --global credential.helper "" 2>$null | Out-Null
+git config --global --add credential.helper store 2>$null | Out-Null
+git config --local credential.helper "" 2>$null | Out-Null
+git config --local --add credential.helper store 2>$null | Out-Null
 $env:GIT_TERMINAL_PROMPT = '0'
 $credFile = Join-Path $env:USERPROFILE '.git-credentials'
 if (-not (Test-Path $credFile)) {
