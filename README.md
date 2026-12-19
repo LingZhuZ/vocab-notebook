@@ -2,6 +2,8 @@
 
 基于艾宾浩斯遗忘曲线的个人背单词应用。纯前端（HTML / CSS / JS），无需服务器、无需安装依赖，打开网页即可使用。
 
+**🌐 在线使用：<https://lingzhuz.github.io/vocab-notebook/>** （手机上可「添加到主屏幕」当 App 用，支持离线）
+
 ## 功能
 
 - **认识 / 模糊 / 忘记** 三档评价，按遗忘曲线动态调整每个词的出现概率
@@ -15,7 +17,7 @@
 
 **本地使用**：双击 `index.html`（Edge / Chrome）。
 
-**手机使用**：把本仓库开启 GitHub Pages，手机浏览器访问后"添加到主屏幕"。详见 [部署说明.md](部署说明.md)。
+**手机使用**：直接打开 <https://lingzhuz.github.io/vocab-notebook/>，浏览器菜单里「添加到主屏幕」。详见 [部署说明.md](部署说明.md)。
 
 ## 快捷键
 
@@ -64,4 +66,7 @@ python build_words.py
 pwsh build_audio.ps1
 ```
 
-然后重新上传 `words-data.js`、`words.json` 和新增的音频文件即可。
+然后双击 `deploy.ps1` 一键发布到线上（自动 `git add/commit/push`）。
+
+> 本机已装好 Git 与 GitHub CLI，`origin` 已指向本仓库，并配置了走系统代理；
+> token 存在 `%APPDATA%\GitHub CLI\hosts.yml`，可随时在 GitHub 设置里撤销。

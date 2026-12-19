@@ -1,0 +1,11 @@
+# 临时与中间文件
+_tmp_*
+*.tmp
+*.log
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# 个人备份（导出的进度 JSON 不要进仓库，避免冲突）
+背单词备份_*.json
+backup_*.json
