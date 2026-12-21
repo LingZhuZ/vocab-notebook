@@ -1660,5 +1660,516 @@ window.WORDS = [
     ],
     "source": "How Cities Are Learning to Beat the Heat",
     "added": "2026-12-19"
+  },
+  {
+    "word": "rustle",
+    "phonetic": "/ˈrʌsl/",
+    "pos": "v. / n.",
+    "common": [
+      "n. 沙沙声；窸窣声",
+      "v. 发出沙沙声；使沙沙作响"
+    ],
+    "other": [
+      "v. 偷（牲畜）；偷窃（美式口语）",
+      "v. 迅速弄到；赶紧准备（rustle up）"
+    ],
+    "forms": [
+      {
+        "label": "第三人称单数",
+        "value": "rustles"
+      },
+      {
+        "label": "过去式 / 过去分词",
+        "value": "rustled"
+      },
+      {
+        "label": "现在分词",
+        "value": "rustling"
+      },
+      {
+        "label": "形容词",
+        "value": "rustling（沙沙作响的；窸窣声）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "the rustle of leaves",
+        "zh": "树叶的沙沙声"
+      },
+      {
+        "en": "rustle up some food",
+        "zh": "赶紧弄点吃的"
+      },
+      {
+        "en": "a rustling sound",
+        "zh": "沙沙声"
+      }
+    ],
+    "source": "The Boy Who Listened to Rivers",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "previous",
+    "phonetic": "/ˈpriːviəs/",
+    "pos": "adj.",
+    "common": [
+      "以前的；先前的；上一次的"
+    ],
+    "other": [
+      "（时间或顺序上）在前的；早先的",
+      "（previous to）在……之前（较正式）"
+    ],
+    "forms": [
+      {
+        "label": "词形变化",
+        "value": "无常见屈折变化（形容词）"
+      },
+      {
+        "label": "副词",
+        "value": "previously（以前；先前）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "previous months",
+        "zh": "之前的几个月"
+      },
+      {
+        "en": "the previous day",
+        "zh": "前一天"
+      },
+      {
+        "en": "previous experience",
+        "zh": "以往的经验"
+      }
+    ],
+    "source": "The Boy Who Listened to Rivers",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "convinced",
+    "phonetic": "/kənˈvɪnst/",
+    "pos": "adj. / v.",
+    "common": [
+      "确信的；坚信的"
+    ],
+    "other": [
+      "v. convince 的过去式/过去分词：说服；使确信"
+    ],
+    "forms": [
+      {
+        "label": "动词原形",
+        "value": "convince（使确信；说服）"
+      },
+      {
+        "label": "形容词",
+        "value": "convincing（令人信服的）"
+      },
+      {
+        "label": "名词",
+        "value": "conviction（坚定信念；定罪）"
+      },
+      {
+        "label": "否定形容词",
+        "value": "unconvinced（不信服的；未确信的）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "be convinced of",
+        "zh": "确信……"
+      },
+      {
+        "en": "be convinced that",
+        "zh": "确信……；坚信……"
+      },
+      {
+        "en": "convince sb to do sth",
+        "zh": "说服某人做某事"
+      }
+    ],
+    "source": "The Boy Who Listened to Rivers",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "insist",
+    "phonetic": "/ɪnˈsɪst/",
+    "pos": "v.",
+    "common": [
+      "坚持；坚持要求",
+      "坚称；坚决认为"
+    ],
+    "other": [
+      "强调；坚持说（insist that...）"
+    ],
+    "forms": [
+      {
+        "label": "第三人称单数",
+        "value": "insists"
+      },
+      {
+        "label": "过去式 / 过去分词",
+        "value": "insisted"
+      },
+      {
+        "label": "现在分词",
+        "value": "insisting"
+      },
+      {
+        "label": "形容词",
+        "value": "insistent（坚持的；急切的）"
+      },
+      {
+        "label": "名词",
+        "value": "insistence（坚持；坚决要求）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "insist on / upon",
+        "zh": "坚持；坚决要求"
+      },
+      {
+        "en": "insist that",
+        "zh": "坚持认为/要求……"
+      },
+      {
+        "en": "insist on doing sth",
+        "zh": "坚持做某事"
+      }
+    ],
+    "source": "The Boy Who Listened to Rivers",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "excitement",
+    "phonetic": "/ɪkˈsaɪtmənt/",
+    "pos": "n.",
+    "common": [
+      "兴奋；激动；刺激"
+    ],
+    "other": [
+      "令人激动的事；刺激因素"
+    ],
+    "forms": [
+      {
+        "label": "动词",
+        "value": "excite（使兴奋；激发）"
+      },
+      {
+        "label": "形容词",
+        "value": "excited（兴奋的）；exciting（令人兴奋的）"
+      },
+      {
+        "label": "副词",
+        "value": "excitedly（兴奋地）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "with excitement",
+        "zh": "兴奋地；激动地"
+      },
+      {
+        "en": "in excitement",
+        "zh": "兴奋地；激动地"
+      },
+      {
+        "en": "excitement about / over",
+        "zh": "对……的兴奋/激动"
+      }
+    ],
+    "source": "The Boy Who Listened to Rivers",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "publish",
+    "phonetic": "/ˈpʌblɪʃ/",
+    "pos": "v.",
+    "common": [
+      "出版；发行；发表"
+    ],
+    "other": [
+      "公布；发布（信息）",
+      "在网络上发布（内容）"
+    ],
+    "forms": [
+      {
+        "label": "第三人称单数",
+        "value": "publishes"
+      },
+      {
+        "label": "过去式 / 过去分词",
+        "value": "published"
+      },
+      {
+        "label": "现在分词",
+        "value": "publishing"
+      },
+      {
+        "label": "名词",
+        "value": "publisher（出版者；出版商）；publication（出版；出版物）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "publish a book",
+        "zh": "出版一本书"
+      },
+      {
+        "en": "publish online",
+        "zh": "在网上发布"
+      },
+      {
+        "en": "publish findings",
+        "zh": "发表研究结果"
+      }
+    ],
+    "source": "The Boy Who Listened to Rivers",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "once",
+    "phonetic": "/wʌns/",
+    "pos": "adv. / conj.",
+    "common": [
+      "一次；曾经",
+      "一旦；一……就……"
+    ],
+    "other": [
+      "n. 一次；一回",
+      "conj. 一旦（引导条件状语从句）"
+    ],
+    "forms": [
+      {
+        "label": "词形变化",
+        "value": "无常见屈折变化（副词/连词）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "once upon a time",
+        "zh": "从前；很久以前"
+      },
+      {
+        "en": "at once",
+        "zh": "立刻；同时"
+      },
+      {
+        "en": "once in a while",
+        "zh": "偶尔；有时"
+      }
+    ],
+    "source": "The Boy Who Listened to Rivers",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "for a while",
+    "phonetic": "/fə(r) ə waɪl/",
+    "pos": "phr.",
+    "common": [
+      "暂时；一会儿；一段时间"
+    ],
+    "other": [
+      "有一段时间；一度（作状语）"
+    ],
+    "forms": [
+      {
+        "label": "相关词形",
+        "value": "while：n. 一会儿；conj. 当……时；然而"
+      },
+      {
+        "label": "词形变化",
+        "value": "固定短语，无屈折变化"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "after a while",
+        "zh": "过了一会儿"
+      },
+      {
+        "en": "for a while",
+        "zh": "暂时；一会儿"
+      },
+      {
+        "en": "once in a while",
+        "zh": "偶尔；有时"
+      }
+    ],
+    "source": "The High Price of Frictionless Living",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "convenience",
+    "phonetic": "/kənˈviːniəns/",
+    "pos": "n.",
+    "common": [
+      "便利；方便"
+    ],
+    "other": [
+      "方便的事物；便利设施",
+      "（at one's convenience）在某人方便的时候"
+    ],
+    "forms": [
+      {
+        "label": "形容词",
+        "value": "convenient（方便的）；inconvenient（不方便的）"
+      },
+      {
+        "label": "副词",
+        "value": "conveniently（方便地）；inconveniently（不便地）"
+      },
+      {
+        "label": "名词",
+        "value": "inconvenience（不便；麻烦）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "at your convenience",
+        "zh": "在你方便的时候"
+      },
+      {
+        "en": "for convenience",
+        "zh": "为了方便"
+      },
+      {
+        "en": "convenience store",
+        "zh": "便利店"
+      }
+    ],
+    "source": "The High Price of Frictionless Living",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "assistant",
+    "phonetic": "/əˈsɪstənt/",
+    "pos": "n. / adj.",
+    "common": [
+      "助手；助理；售货员"
+    ],
+    "other": [
+      "adj. 助理的；辅助的"
+    ],
+    "forms": [
+      {
+        "label": "动词",
+        "value": "assist（帮助；协助）"
+      },
+      {
+        "label": "名词",
+        "value": "assistance（帮助；援助）"
+      },
+      {
+        "label": "复数",
+        "value": "assistants"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "a writing assistant",
+        "zh": "写作助手"
+      },
+      {
+        "en": "teaching assistant",
+        "zh": "助教"
+      },
+      {
+        "en": "shop assistant",
+        "zh": "店员；售货员"
+      }
+    ],
+    "source": "The High Price of Frictionless Living",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "disguise",
+    "phonetic": "/dɪsˈɡaɪz/",
+    "pos": "v. / n.",
+    "common": [
+      "v. 伪装；掩饰；冒充",
+      "n. 伪装；伪装物"
+    ],
+    "other": [
+      "v. 掩盖（真实情感、意图等）"
+    ],
+    "forms": [
+      {
+        "label": "第三人称单数",
+        "value": "disguises"
+      },
+      {
+        "label": "过去式 / 过去分词",
+        "value": "disguised"
+      },
+      {
+        "label": "现在分词",
+        "value": "disguising"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "disguise oneself as",
+        "zh": "把自己伪装成……"
+      },
+      {
+        "en": "in disguise",
+        "zh": "乔装打扮；伪装"
+      },
+      {
+        "en": "disguised as",
+        "zh": "伪装成……"
+      }
+    ],
+    "source": "The High Price of Frictionless Living",
+    "added": "2026-12-21"
+  },
+  {
+    "word": "struggle",
+    "phonetic": "/ˈstrʌɡl/",
+    "pos": "v. / n.",
+    "common": [
+      "v. 奋斗；挣扎；努力",
+      "n. 斗争；挣扎；难事"
+    ],
+    "other": [
+      "v. 艰难地移动；吃力地做",
+      "n. 努力；奋斗历程"
+    ],
+    "forms": [
+      {
+        "label": "第三人称单数",
+        "value": "struggles"
+      },
+      {
+        "label": "过去式 / 过去分词",
+        "value": "struggled"
+      },
+      {
+        "label": "现在分词",
+        "value": "struggling"
+      },
+      {
+        "label": "形容词",
+        "value": "struggling（挣扎的；苦苦支撑的）"
+      }
+    ],
+    "phrases": [
+      {
+        "en": "struggle to do sth",
+        "zh": "努力做某事；挣扎着做某事"
+      },
+      {
+        "en": "struggle with / against",
+        "zh": "与……作斗争；同……搏斗"
+      },
+      {
+        "en": "struggle for",
+        "zh": "为……而奋斗"
+      }
+    ],
+    "source": "The High Price of Frictionless Living",
+    "added": "2026-12-21"
   }
 ];
